@@ -1,0 +1,38 @@
+.search-bar {
+  position: relative;
+  margin-bottom: 15px;
+  max-width: 420px;
+
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 10px 36px 10px 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.search-bar input::-webkit-search-decoration,
+.search-bar input::-webkit-search-cancel-button,
+.search-bar input::-webkit-search-results-button,
+.search-bar input::-webkit-search-results-decoration {
+  display: none;
+}
+
+.search-bar input::-ms-clear,
+.search-bar input::-ms-reveal {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.search-clear {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: none;
+}

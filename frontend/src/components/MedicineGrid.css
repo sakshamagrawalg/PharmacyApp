@@ -1,0 +1,91 @@
+/* Styles specific to MedicineGrid component */
+.grid-wrapper {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.medicine-grid {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: auto;
+}
+
+.medicine-grid th,
+.medicine-grid td {
+  padding: 12px 12px;
+  vertical-align: middle;
+}
+
+.medicine-grid th {
+  color: #111827;
+  font-weight: 700;
+}
+
+.medicine-grid td:last-child,
+.medicine-grid th:last-child {
+  width: 64px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.status-column {
+  width: 200px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-left: 30px;
+}
+
+.grid-status {
+  padding: 40px 0;
+  text-align: center;
+  color: #6b7280;
+}
+
+/* Status panel for expiring / low-stock items */
+
+/* Row states */
+.row-expiring {
+  background: #fde2e1;
+}
+
+.row-low-stock {
+  background: #fff6d8;
+}
+
+.badge {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.badge-danger {
+  background: #e57373;
+  color: white;
+}
+
+.badge-warning {
+  background: #e0c845;
+  color: #3f3400;
+}
+
+.btn-icon-delete {
+  background: none;
+  border: 1px solid #d1d5db;
+  color: #374151;
+  padding: 6px 8px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.btn-icon-delete:hover {
+  background: #f3f4f6;
+}
+

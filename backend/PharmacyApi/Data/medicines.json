@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "fullName": "Paracetamol 500mg",
+    "notes": "Common pain reliever and fever reducer.",
+    "expiryDate": "2026-08-05T00:00:00",
+    "quantity": 4,
+    "price": 25.50,
+    "brand": "Cipla"
+  },
+  {
+    "id": 2,
+    "fullName": "Amoxicillin 250mg",
+    "notes": "Broad-spectrum antibiotic, prescription required.",
+    "expiryDate": "2027-03-15T00:00:00",
+    "quantity": 120,
+    "price": 85.00,
+    "brand": "Sun Pharma"
+  },
+  {
+    "id": 3,
+    "fullName": "Cetirizine 10mg",
+    "notes": "Antihistamine for allergy relief.",
+    "expiryDate": "2026-08-01T00:00:00",
+    "quantity": 8,
+    "price": 15.75,
+    "brand": "Dr. Reddy\u0027s"
+  },
+  {
+    "id": 4,
+    "fullName": "Ibuprofen 400mg",
+    "notes": "NSAID for pain and inflammation.",
+    "expiryDate": "2027-11-20T00:00:00",
+    "quantity": 60,
+    "price": 32.00,
+    "brand": "Abbott"
+  },
+  {
+    "id": 5,
+    "fullName": "Metformin 500mg",
+    "notes": "Used for type 2 diabetes management.",
+    "expiryDate": "2026-12-10T00:00:00",
+    "quantity": 200,
+    "price": 45.20,
+    "brand": "Lupin"
+  }
+]
